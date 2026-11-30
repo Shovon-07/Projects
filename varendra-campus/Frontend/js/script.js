@@ -1,5 +1,5 @@
-// const BASE_API = `https://vu-navigation-api.onrender.com`;
-const BASE_API = `http://127.0.0.1:8080`;
+const BASE_API = `https://vu-navigation-api.onrender.com`;
+// const BASE_API = `http://127.0.0.1:8080`;
 
 const names = [
   "main-gate", // 0
