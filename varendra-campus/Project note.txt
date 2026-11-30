@@ -2,3 +2,6 @@
 Shortest path finding : 
 Location management : 
 Favorite locations/ wish list/ want-to-go : 
+
+এই কোডে adjancy list কোনগুলো হচ্ছে তা লিখ
+dijkstra এর concept বুঝিয়ে দাও
