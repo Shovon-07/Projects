@@ -18,7 +18,7 @@ inline void addVertex(int u, int v, int weight, vector<vector<pair<int, int>>> &
     graph[v].push_back({u, weight});
 }
 
-inline pair<vector<int>, int> dijkstra(int source, int destination, const vector<vector<pair<int, int>>> &graph)
+inline pair<vector<int>, int> findPath(int source, int destination, const vector<vector<pair<int, int>>> &graph)
 {
     int n = graph.size();
     vector<int> dist(n, INF);  // Stores the minimum distance
@@ -31,24 +31,24 @@ inline pair<vector<int>, int> dijkstra(int source, int destination, const vector
     while (!pq.empty())
     {
         int currentDist = pq.top().first;
-        int u = pq.top().second;
+        int currentVertex = pq.top().second;
         pq.pop();
 
-        if (currentDist != dist[u])
+        if (currentDist != dist[currentVertex])
             continue;
-        if (u == destination)
+        if (currentVertex == destination)
             break;
 
-        for (auto edge : graph[u])
+        for (auto edge : graph[currentVertex])
         {
-            int v = edge.first;
+            int vertex = edge.first;
             int weight = edge.second;
 
-            if (dist[u] + weight < dist[v])
+            if (dist[currentVertex] + weight < dist[vertex])
             {
-                dist[v] = dist[u] + weight;
-                parent[v] = u;
-                pq.push({dist[v], v});
+                dist[vertex] = dist[currentVertex] + weight;
+                parent[vertex] = currentVertex;
+                pq.push({dist[vertex], vertex});
             }
         }
     }

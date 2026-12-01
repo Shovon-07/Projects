@@ -70,7 +70,7 @@ int main()
             int source = data.at("source").get<int>();
             int destination = data.at("destination").get<int>();
 
-            auto [path, totalDist] = dijkstra(source, destination, graph);
+            auto [path, totalDist] = findPath(source, destination, graph);
 
             json response = {
                 {"path", path},
