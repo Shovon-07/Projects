@@ -21,8 +21,8 @@ inline void addUndirectedEdge(int u, int v, int weight, vector<vector<pair<int, 
 inline pair<vector<int>, int> dijkstra(int source, int destination, const vector<vector<pair<int, int>>> &graph)
 {
     int n = graph.size();
-    vector<int> dist(n, INF);
-    vector<int> parent(n, -1);
+    vector<int> dist(n, INF);  // Stores the minimum distance
+    vector<int> parent(n, -1); // It stores the ID of prev vertex
     priority_queue<pair<int, int>, vector<pair<int, int>>, greater<pair<int, int>>> pq;
 
     dist[source] = 0;

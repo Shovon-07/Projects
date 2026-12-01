@@ -7,11 +7,6 @@
       content="width=device-width, initial-scale=1.0 maximum-scale=1, user-scalable=no"
     />
     <link rel="stylesheet" href="./css/style.css" />
-    <!-- <link rel="stylesheet" href="./css/header.css" />
-    <link rel="stylesheet" href="./css/map.css" />
-    <link rel="stylesheet" href="./css/controlPanel.css" />
-    <link rel="stylesheet" href="./css/wishList.css" />
-    <link rel="stylesheet" href="./css/scrollbar.css" /> -->
     <link rel="shortcut icon" href="./img/Vu logo.png" type="image/x-icon" />
     <link
       rel="stylesheet"
@@ -62,7 +57,6 @@
             xmlns="http://www.w3.org/2000/svg"
           >
             <g id="mapContent">
-              <!-- Academic Building Complex (Exact Hand-Drawn Sketch Geometry) -->
               <g id="buildings">
                 <path
                   d="M 195 175 L 845 175 L 845 465 L 485 465 L 485 375 L 195 375 Z"
@@ -70,7 +64,6 @@
                   stroke="#475569"
                   stroke-width="2.5"
                 />
-                <!-- Central Spine Divider -->
                 <line
                   x1="485"
                   y1="175"
@@ -81,7 +74,6 @@
                   stroke-dasharray="5,5"
                 />
 
-                <!-- Central Tree Circle -->
                 <circle
                   cx="340"
                   cy="465"
@@ -102,9 +94,7 @@
                 </text>
               </g>
 
-              <!-- Roads & Pathways (Smooth Curves, No Arrows, Multiples of 10) -->
               <g id="roads">
-                <!-- Bottom Outer Road -->
                 <line
                   id="edge-0-1"
                   class="road"
@@ -122,7 +112,6 @@
                   y2="695"
                 />
 
-                <!-- Left & Top Outer Perimeter -->
                 <path id="edge-1-3" class="road" d="M 60 695 Q 35 495 35 315" />
                 <path
                   id="edge-3-39"
@@ -136,7 +125,6 @@
                 />
                 <path id="edge-4-5" class="road" d="M 280 50 Q 600 38 925 55" />
 
-                <!-- Right Outer Perimeter -->
                 <path
                   id="edge-2-7"
                   class="road"
@@ -158,7 +146,6 @@
                   d="M 940 90 Q 935 70 925 55"
                 />
 
-                <!-- Main Gate (0) & Gate 2 (1) to P3 (36) -->
                 <line
                   id="edge-0-36"
                   class="road"
@@ -173,7 +160,6 @@
                   d="M 60 695 Q 205 645 370 620"
                 />
 
-                <!-- P3 (36) to P4 (37) to Bus Stand (3) -->
                 <path
                   id="edge-36-37"
                   class="road"
@@ -185,7 +171,6 @@
                   d="M 165 510 Q 115 415 35 315"
                 />
 
-                <!-- P3 (36) to P5 (38) -->
                 <line
                   id="edge-36-38"
                   class="road"
@@ -195,7 +180,6 @@
                   y2="605"
                 />
 
-                <!-- P5 (38) to Stair (33) & Parking (29) -->
                 <line
                   id="edge-38-33"
                   class="road"
@@ -210,7 +194,6 @@
                   d="M 485 605 Q 605 595 695 545"
                 />
 
-                <!-- Main Gate (0) & Gate 2 (1) Direct Curve to NCC Bank (23) -->
                 <path
                   id="edge-0-23"
                   class="road"
@@ -222,7 +205,6 @@
                   d="M 60 695 Q 245 480 545 395"
                 />
 
-                <!-- NCC Bank (23) & CSE Faculty (24) Connections -->
                 <line
                   id="edge-23-24"
                   class="road"
@@ -258,7 +240,6 @@
                   d="M 595 450 Q 685 480 785 465"
                 />
 
-                <!-- CSE Faculty (24) -> P1 (34) -> P2 (35) Loop -->
                 <path
                   id="edge-24-34"
                   class="road"
@@ -280,7 +261,6 @@
                   d="M 390 570 Q 330 580 270 575"
                 />
 
-                <!-- Left Courtyard Loop (Library, Inventory, Auditorium, EEE Lab) -->
                 <path
                   id="edge-9-17"
                   class="road"
@@ -302,7 +282,6 @@
                   d="M 225 425 Q 245 360 315 335"
                 />
 
-                <!-- Bus Stand (3) to Top-Left Gate (10), Plaza (15), Girls Common (20) -->
                 <line
                   id="edge-39-10"
                   class="road"
@@ -322,7 +301,6 @@
                   d="M 35 315 Q 280 135 575 215"
                 />
 
-                <!-- Top-Left Wing (Info Desk, Mosque, Pharmacy, Boys Common, Sinat, Plaza) -->
                 <line
                   id="edge-10-11"
                   class="road"
@@ -394,7 +372,6 @@
                   y2="275"
                 />
 
-                <!-- Central Spine (Stair -> Central Corridor -> Plaza) -->
                 <line
                   id="edge-33-8"
                   class="road"
@@ -412,7 +389,6 @@
                   y2="275"
                 />
 
-                <!-- Top-Right Wing (Plaza, Girls Common, American Corner, CR Center, BBA Dept) -->
                 <line
                   id="edge-14-20"
                   class="road"
@@ -440,7 +416,6 @@
                   d="M 600 275 Q 645 345 670 430"
                 />
 
-                <!-- East Wing (CR Center, EEE Office, Lift, CSE Office, Parking, Medical) -->
                 <line
                   id="edge-21-26"
                   class="road"
@@ -480,7 +455,6 @@
                   d="M 695 545 Q 750 515 785 465"
                 />
 
-                <!-- Right Side Gates to Garden & Canteen -->
                 <line
                   id="edge-21-31"
                   class="road"
@@ -515,7 +489,6 @@
                 />
               </g>
 
-              <!-- Estimated Distance Labels (Strictly Multiples of 10: 10m, 20m, 30m...) -->
               <g class="road-distance">
                 <text x="215" y="687">90m</text>
                 <text x="665" y="687">140m</text>
@@ -815,7 +788,6 @@
                   r="7.5"
                 />
 
-                <!-- Junction Nodes P1-P5 & Outer Corners (34 to 40 - Not in dropdown) -->
                 <circle
                   id="node-p1"
                   class="node junction"
@@ -993,27 +965,9 @@
               <i class="fa-solid fa-plus"></i> Save Route
             </button>
           </div>
-          <ol id="wishlistContainer" class="custom-scrollbar">
-            <!-- Backend থেকে ডায়নামিকালি লোড হবে -->
-          </ol>
+          <ol id="wishlistContainer" class="custom-scrollbar"></ol>
         </div>
       </section>
-
-      <!-- <section class="wishList">
-        <div class="list">
-          <button class="selected"><i class="fa-regular fa-heart"></i>Favorites +</button>
-          <button><i class="fa-regular fa-bookmark"></i>Saved places +</button>
-          <button><i class="fa-regular fa-flag"></i>Want to go +</button>
-        </div>
-        <div class="places">
-          <p>Places</p>
-          <ol>
-            <li>Main Gate -> CSE Faculty</li>
-            <li>Gate 2 -> Library (b)</li>
-            <li>Bus Stand -> Canteen</li>
-          </ol>
-        </div>
-      </section> -->
     </div>
 
     <footer>
