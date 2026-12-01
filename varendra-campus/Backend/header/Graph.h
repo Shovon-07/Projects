@@ -12,7 +12,7 @@ using namespace std;
 const int INF = INT_MAX;
 const int VERTEX_COUNT = 41; // 34 Campus Locations + 7 Junctions
 
-inline void addUndirectedEdge(int u, int v, int weight, vector<vector<pair<int, int>>> &graph)
+inline void addVertex(int u, int v, int weight, vector<vector<pair<int, int>>> &graph)
 {
     graph[u].push_back({v, weight});
     graph[v].push_back({u, weight});
@@ -74,96 +74,96 @@ inline pair<vector<int>, int> dijkstra(int source, int destination, const vector
 inline void initializeCampusGraph(vector<vector<pair<int, int>>> &graph)
 {
     // 1. Bottom Outer Road
-    addUndirectedEdge(0, 1, 90, graph);
-    addUndirectedEdge(0, 2, 140, graph);
+    addVertex(0, 1, 90, graph);
+    addVertex(0, 2, 140, graph);
 
     // 2. Left & Top Outer Perimeter
-    addUndirectedEdge(1, 3, 100, graph);
-    addUndirectedEdge(3, 39, 50, graph);
-    addUndirectedEdge(39, 4, 90, graph);
-    addUndirectedEdge(4, 5, 160, graph);
+    addVertex(1, 3, 100, graph);
+    addVertex(3, 39, 50, graph);
+    addVertex(39, 4, 90, graph);
+    addVertex(4, 5, 160, graph);
 
     // 3. Right Outer Perimeter
-    addUndirectedEdge(2, 7, 110, graph);
-    addUndirectedEdge(7, 6, 80, graph);
-    addUndirectedEdge(6, 40, 40, graph);
-    addUndirectedEdge(40, 5, 40, graph);
+    addVertex(2, 7, 110, graph);
+    addVertex(7, 6, 80, graph);
+    addVertex(6, 40, 40, graph);
+    addVertex(40, 5, 40, graph);
 
     // 4. Main Gate (0) & Gate 2 (1) to P3 (36)
-    addUndirectedEdge(0, 36, 30, graph);
-    addUndirectedEdge(1, 36, 90, graph);
+    addVertex(0, 36, 30, graph);
+    addVertex(1, 36, 90, graph);
 
     // 5. P3 (36) -> P4 (37) -> Bus Stand (3)
-    addUndirectedEdge(36, 37, 60, graph);
-    addUndirectedEdge(37, 3, 70, graph);
+    addVertex(36, 37, 60, graph);
+    addVertex(37, 3, 70, graph);
 
     // 6. P3 (36) -> P5 (38) -> Stair (33) & Parking (29)
-    addUndirectedEdge(36, 38, 30, graph);
-    addUndirectedEdge(38, 33, 30, graph);
-    addUndirectedEdge(38, 29, 50, graph);
+    addVertex(36, 38, 30, graph);
+    addVertex(38, 33, 30, graph);
+    addVertex(38, 29, 50, graph);
 
     // 7. Main Gate (0) & Gate 2 (1) Direct Curve to NCC Bank (23)
-    addUndirectedEdge(0, 23, 60, graph);
-    addUndirectedEdge(1, 23, 110, graph);
+    addVertex(0, 23, 60, graph);
+    addVertex(1, 23, 110, graph);
 
     // 8. NCC Bank (23) & CSE Faculty (24) Connections
-    addUndirectedEdge(23, 24, 20, graph);
-    addUndirectedEdge(23, 25, 30, graph);
-    addUndirectedEdge(24, 25, 20, graph);
-    addUndirectedEdge(24, 29, 40, graph);
-    addUndirectedEdge(24, 28, 50, graph);
+    addVertex(23, 24, 20, graph);
+    addVertex(23, 25, 30, graph);
+    addVertex(24, 25, 20, graph);
+    addVertex(24, 29, 40, graph);
+    addVertex(24, 28, 50, graph);
 
     // 9. CSE Faculty (24) -> P1 (34) -> P2 (35) -> EEE Lab (19) & Library (9)
-    addUndirectedEdge(24, 34, 30, graph);
-    addUndirectedEdge(34, 35, 40, graph);
-    addUndirectedEdge(35, 19, 20, graph);
-    addUndirectedEdge(35, 9, 30, graph);
+    addVertex(24, 34, 30, graph);
+    addVertex(34, 35, 40, graph);
+    addVertex(35, 19, 20, graph);
+    addVertex(35, 9, 30, graph);
 
     // 10. Left Courtyard Loop
-    addUndirectedEdge(9, 17, 50, graph);
-    addUndirectedEdge(17, 18, 30, graph);
-    addUndirectedEdge(18, 19, 40, graph);
-    addUndirectedEdge(17, 12, 40, graph);
+    addVertex(9, 17, 50, graph);
+    addVertex(17, 18, 30, graph);
+    addVertex(18, 19, 40, graph);
+    addVertex(17, 12, 40, graph);
 
     // 11. Bus Stand (3) to Top-Left Gate (10), Plaza (15), Girls Common (20)
-    addUndirectedEdge(39, 10, 40, graph);
-    addUndirectedEdge(3, 15, 90, graph);
-    addUndirectedEdge(3, 20, 120, graph);
+    addVertex(39, 10, 40, graph);
+    addVertex(3, 15, 90, graph);
+    addVertex(3, 20, 120, graph);
 
     // 12. Top-Left Wing
-    addUndirectedEdge(10, 11, 30, graph);
-    addUndirectedEdge(11, 13, 40, graph);
-    addUndirectedEdge(13, 14, 20, graph);
-    addUndirectedEdge(14, 15, 30, graph);
-    addUndirectedEdge(13, 15, 50, graph);
-    addUndirectedEdge(11, 12, 30, graph);
-    addUndirectedEdge(12, 14, 40, graph);
-    addUndirectedEdge(12, 16, 30, graph);
-    addUndirectedEdge(16, 15, 30, graph);
+    addVertex(10, 11, 30, graph);
+    addVertex(11, 13, 40, graph);
+    addVertex(13, 14, 20, graph);
+    addVertex(14, 15, 30, graph);
+    addVertex(13, 15, 50, graph);
+    addVertex(11, 12, 30, graph);
+    addVertex(12, 14, 40, graph);
+    addVertex(12, 16, 30, graph);
+    addVertex(16, 15, 30, graph);
 
     // 13. Central Spine
-    addUndirectedEdge(33, 8, 30, graph);
-    addUndirectedEdge(8, 15, 40, graph);
+    addVertex(33, 8, 30, graph);
+    addVertex(8, 15, 40, graph);
 
     // 14. Top-Right Wing
-    addUndirectedEdge(14, 20, 50, graph);
-    addUndirectedEdge(20, 21, 50, graph);
-    addUndirectedEdge(15, 22, 40, graph);
-    addUndirectedEdge(22, 25, 50, graph);
+    addVertex(14, 20, 50, graph);
+    addVertex(20, 21, 50, graph);
+    addVertex(15, 22, 40, graph);
+    addVertex(22, 25, 50, graph);
 
     // 15. East Wing Offices, Lift, Parking & Medical
-    addUndirectedEdge(21, 26, 40, graph);
-    addUndirectedEdge(26, 27, 20, graph);
-    addUndirectedEdge(27, 28, 20, graph);
-    addUndirectedEdge(29, 30, 20, graph);
-    addUndirectedEdge(29, 28, 30, graph);
+    addVertex(21, 26, 40, graph);
+    addVertex(26, 27, 20, graph);
+    addVertex(27, 28, 20, graph);
+    addVertex(29, 30, 20, graph);
+    addVertex(29, 28, 30, graph);
 
     // 16. Right Side Gates to Garden & Canteen
-    addUndirectedEdge(21, 31, 40, graph);
-    addUndirectedEdge(31, 40, 50, graph);
-    addUndirectedEdge(31, 7, 60, graph);
-    addUndirectedEdge(28, 32, 30, graph);
-    addUndirectedEdge(32, 7, 40, graph);
+    addVertex(21, 31, 40, graph);
+    addVertex(31, 40, 50, graph);
+    addVertex(31, 7, 60, graph);
+    addVertex(28, 32, 30, graph);
+    addVertex(32, 7, 40, graph);
 }
 
 #endif
